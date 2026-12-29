@@ -1,0 +1,30 @@
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+print("Addition:", num1 + num2)
+print("Subtraction:", num1 - num2)
+print("Multiplication:", num1 * num2)
+print("Division:", num1 / num2)
+print("Floor Division:", num1 // num2)
+print("Modulus:", num1 % num2)
+print("Exponentiation:", num1 ** num2)
+
+print("Expression 1:", 10 + 4 * 2)
+print("Expression 2:", (20 - 5) / 3)
+print("Expression 3:", 2 ** 3 + 6)
+print("Expression 4:", 17 // 5 + 17 % 5)
+print("Expression 5:", 8 + 2 * 3 ** 2)
+
+x = 10
+
+print("Original value:", x)
+
+x += 5
+print("After += 5:", x)
+
+x -= 3
+print("After -= 3:", x)
+
+x *= 2
+print("After *= 2:", x)
